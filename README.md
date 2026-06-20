@@ -38,3 +38,4 @@ node main.js test2.txt
 | **REHACER** | $O(n)$ | Sigue la misma lógica que `DESHACER`. [cite_start]Extraer el snapshot del tope de la pila toma tiempo constante $O(1)$, pero requiere la reconstrucción completa de los nodos de la lista enlazada en tiempo lineal $O(n)$[cite: 142, 151]. |
 
 # Video
+https://drive.google.com/file/d/13w6lBvaQrxjCuCiEliYpNd14-uwf51mg/view?usp=sharing
