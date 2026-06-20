@@ -1,0 +1,8 @@
+ESCRIBIR estructura de datos
+BUSCAR de
+REEMPLAZAR datos pilas
+MOSTRAR
+BORRAR 6
+MOSTRAR
+DESHACER
+MOSTRAR
